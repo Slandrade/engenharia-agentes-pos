@@ -1,0 +1,14 @@
+# Python / Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Runtime artifacts gerados durante execução local
+chroma_*/
+documentos_pdf/
+mcp_server_stderr.log
+collateral_worklist*.csv
