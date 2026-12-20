@@ -1,0 +1,19 @@
+asset_registry_id,client_id,category,has_prior_lien,lien_holder,lien_degree,last_appraisal_date,last_appraised_value_brl,registry_status,notes
+MAT-CRI-88412,CLI-1042,Alienação Fiduciária de Imóvel,Não,,Livre,2026-03-15,2100000.00,Regular,"Matrícula CRI Contagem/MG livre de hipotecas, penhoras ou alienações anteriores; laudo dentro do prazo de 12 meses."
+CHASSI-LOTE-9021,CLI-1105,Alienação Fiduciária de Veículos,Não,,Livre,2026-08-20,850000.00,Regular,Veículos zero km com nota fiscal de fábrica recente (menos de 90 dias) e sem gravame SNG.
+FIANCA-ITAU-7741,CLI-5018,Carta de Fiança Bancária,Não,,Livre,2026-09-01,4500000.00,Regular,Minuta pré-validada no Balcão; banco emissor Prime rating AAA nacional.
+EQUIP-SERIE-4419,CLI-2031,Alienação Fiduciária de Máquinas e Equipamentos,Não,,Livre,2026-08-15,1250000.00,Regular,Equipamento médico novo com nota fiscal e número de série livre de gravame no RTD.
+REG-CERC-45120,CLI-2088,Cessão Fiduciária de Recebíveis,Não,,Livre,2026-09-01,960000.00,Regular,Agenda de cartões Visa/Mastercard na CERC livre de trava em favor de outras instituições.
+CDB-NDR-99012,CLI-1099,Aplicação Financeira (CDB/Fundo),Não,,Livre,2026-09-02,420000.00,Regular,Título CDB custodiado no NDR Bank disponível para bloqueio imediato.
+REG-B3-61029,CLI-2150,Cessão Fiduciária de Recebíveis,Não,,Livre,2026-09-03,2070000.00,Regular,Duplicatas performadas registradas na B3 contra sacados independentes do setor automotivo.
+MAT-CRI-55201,CLI-4010,Alienação Fiduciária de Imóvel,Não,,Livre,2026-04-10,4480000.00,Regular,"Imóvel rural com matrícula individualizada, CAR ativo e sem hipotecas vigentes."
+MAQ-PAT-30991,CLI-5001,Alienação Fiduciária de Máquinas e Equipamentos,Não,,Livre,2025-11-10,8990000.00,Laudo Vencido,"Sem gravame anterior no RTD, porém o último laudo registrado em 2025-11-10 ultrapassa a validade máxima de 6 meses para máquinas (MAN-002)."
+MAQ-PAT-11804,CLI-3090,Alienação Fiduciária de Máquinas e Equipamentos,Não,,Livre,2026-07-05,410000.00,Regular,Equipamento industrial livre de ônus com laudo dentro de 6 meses.
+MAQ-PAT-77410,CLI-2219,Alienação Fiduciária de Máquinas e Equipamentos,Não,,Livre,2026-06-18,3080000.00,Regular,3 escavadeiras livres de gravame com laudo válido.
+FUNDO-NDR-33108,CLI-1180,Aplicação Financeira (CDB/Fundo),Não,,Livre,2026-09-06,1210000.00,Regular,Cotas de Fundo DI custodiadas no NDR Bank livres para bloqueio.
+REG-B3-88210,CLI-5090,Cessão Fiduciária de Recebíveis,Não,,Livre,2026-09-07,1620000.00,Regular,Contratos performados registrados na B3 sem cessão prévia.
+MAT-CRI-10294,CLI-5112,Alienação Fiduciária de Imóvel,Sim,Banco Nacional de Fomento S.A.,1º Grau,2026-05-20,9000000.00,Com Ônus Ativo,Consta hipoteca ativa de 1º grau em favor de terceiro (Banco Nacional de Fomento S.A.) na certidão de ônus reais.
+REG-B3-99104,CLI-2304,Cessão Fiduciária de Recebíveis,Não,,Livre,2026-09-10,2145000.00,Alerta Compliance,"Duplicatas registradas sem gravame prévio, porém sacados identificados como empresas coligadas do mesmo grupo econômico."
+MAT-CRI-64120,CLI-2410,Alienação Fiduciária de Imóvel,Não,,Livre,2025-07-12,760000.00,Laudo Vencido,"Matrícula livre de ônus, porém laudo com mais de 12 meses de emissão."
+FIANCA-SANT-2209,CLI-5205,Carta de Fiança Bancária,Não,,Livre,2026-09-12,3800000.00,Regular,Carta de fiança bancária confirmada junto ao banco emissor Prime (rating AAA).
+CDB-NDR-55001,CLI-5300,Aplicação Financeira (CDB/Fundo),Não,,Livre,2026-09-19,5460000.00,Regular,CDB Institucional custodiado no NDR Bank apto para bloqueio integral.

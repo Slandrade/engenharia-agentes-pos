@@ -11,4 +11,5 @@ __pycache__/
 chroma_*/
 documentos_pdf/
 mcp_server_stderr.log
+servidor_mcp_ndr_bank.py
 collateral_worklist*.csv

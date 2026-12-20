@@ -1,0 +1,20 @@
+client_id,client_name,segment,internal_rating,approved_limit_brl,current_exposure_brl,available_limit_brl,in_default,risk_notes
+CLI-1042,Metalúrgica Vale do Aço S.A.,Middle Market,AA-,5000000.00,2800000.00,2200000.00,Não,Cliente tradicional com histórico adimplente e geração de caixa estável.
+CLI-1105,TransLogística Sudeste Ltda,Empresas,A-,2000000.00,900000.00,1100000.00,Não,Frota renovada periodicamente; contratos de longo prazo.
+CLI-5018,Grupo Energética Minas Sul S.A.,Corporate,AAA,15000000.00,8000000.00,7000000.00,Não,Grupo de energia de primeira linha com excelente liquidez.
+CLI-2031,Clínica Diagnóstica São Lucas Ltda,Empresas,A,2500000.00,1100000.00,1400000.00,Não,Recebíveis pulverizados de planos de saúde; margem confortável.
+CLI-2088,Rede FarmaVida Distribuidora Ltda,Middle Market,A,3000000.00,1400000.00,1600000.00,Não,Atenção a duas solicitações abertas na mesma quinzena (verificar consolidação).
+CLI-1099,Têxtil Alvorada Indústria e Comércio Ltda,Middle Market,A+,2200000.00,800000.00,1400000.00,Não,Mantém aplicações financeiras de liquidez no NDR Bank.
+CLI-3044,Supermercados Bom Preço Regional Ltda,Empresas,BBB,800000.00,600000.00,200000.00,Não,Margem de limite reduzida para novas operações sem garantia real.
+CLI-2150,Plásticos Industriais Triângulo S.A.,Middle Market,A-,4500000.00,2100000.00,2400000.00,Não,Carteira de duplicatas bem pulverizada no setor automotivo.
+CLI-4010,Fazendas Reunidas Cerrado Verde Ltda,Agro,A,6000000.00,2500000.00,3500000.00,Não,Produtor tradicional com safra comercializada em dólar.
+CLI-5001,Agroindustrial Serra Dourada S.A.,Corporate,A+,12000000.00,7200000.00,4800000.00,Não,"Limite disponível atual de R$ 4.800.000,00 é inferior a novas operações acima desse teto sem revisão de limite."
+CLI-3090,Gráfica e Editora Papiro Ltda,Empresas,BBB+,900000.00,450000.00,450000.00,Não,Operações sazonais de material escolar.
+CLI-2219,Construsul Engenharia Pesada S.A.,Middle Market,A-,5500000.00,2600000.00,2900000.00,Não,Contratos ativos com concessionárias rodoviárias.
+CLI-1180,Distribuidora Alimentos Horizonte Ltda,Middle Market,AA-,4000000.00,1500000.00,2500000.00,Não,Conta garantida operada regularmente há 4 anos.
+CLI-3115,Construtora Horizonte Urbano Ltda,Empresas,BBB-,1500000.00,1150000.00,350000.00,Não,Limite disponível insuficiente para novas exposições de R$ 950 mil; exige revisão cadastral.
+CLI-5090,Química Industrial Atlântica S.A.,Corporate,AA,20000000.00,9000000.00,11000000.00,Não,Operações de comércio exterior com hedge cambial regular.
+CLI-5112,Siderúrgica União Nacional S.A.,Corporate,A-,18000000.00,9500000.00,8500000.00,Não,Reperfilamento em análise; checar ônus dos imóveis ofertados.
+CLI-2304,LogMed Distribuição Hospitalar S.A.,Middle Market,BBB+,4000000.00,1900000.00,2100000.00,Não,Grupo familiar com várias coligadas; atenção à vedação de recebíveis intercompany.
+CLI-5205,Construtora e Incorporadora Vanguarda S.A.,Corporate,AA-,14000000.00,7500000.00,6500000.00,Não,Histórico de obras corporativas com fiança bancária.
+CLI-5300,Mineração Pedra Branca S.A.,Corporate,AAA,25000000.00,11000000.00,14000000.00,Não,Alta liquidez em aplicações custodiadas no banco.

@@ -1,0 +1,11 @@
+history_id,operation_date,client_id,category,operation_value_brl,appraised_value_brl,haircut_applied_pct,performance_status
+HIST-2024-010,2024-06-12,CLI-1042,Alienação Fiduciária de Imóvel,1100000.00,1580000.00,20.0,Liquidada sem atraso
+HIST-2025-024,2025-05-18,CLI-1042,Alienação Fiduciária de Imóvel,1350000.00,1920000.00,20.0,Vigente adimplente
+HIST-2025-031,2025-08-04,CLI-5001,Alienação Fiduciária de Máquinas e Equipamentos,4200000.00,6300000.00,25.0,Vigente adimplente
+HIST-2024-044,2024-11-20,CLI-5001,Alienação Fiduciária de Máquinas e Equipamentos,3000000.00,4350000.00,25.0,Liquidada sem atraso
+HIST-2025-052,2025-09-10,CLI-2088,Cessão Fiduciária de Recebíveis,600000.00,750000.00,15.0,Vigente adimplente
+HIST-2025-061,2025-10-22,CLI-2304,Cessão Fiduciária de Recebíveis,900000.00,1260000.00,20.0,Vigente adimplente
+HIST-2025-075,2025-12-01,CLI-5112,Alienação Fiduciária de Imóvel,5000000.00,7200000.00,20.0,Vigente com reperfilamento solicitado
+HIST-2026-008,2026-02-14,CLI-1105,Alienação Fiduciária de Veículos,520000.00,680000.00,20.0,Vigente adimplente
+HIST-2026-019,2026-04-03,CLI-5205,Carta de Fiança Bancária,3200000.00,3200000.00,0.0,Vigente adimplente
+HIST-2026-027,2026-06-21,CLI-5300,Aplicação Financeira (CDB/Fundo),4000000.00,4000000.00,0.0,Vigente adimplente

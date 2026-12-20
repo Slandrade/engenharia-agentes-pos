@@ -1,0 +1,8 @@
+appraiser_id,appraiser_name,categories_supported,is_accredited,active,tier,max_asset_value_brl,quality_score,notes
+AVAL-001,Engenharia AvaliaBrasil Ltda,Alienação Fiduciária de Imóvel | Alienação Fiduciária de Máquinas e Equipamentos,Sim,Sim,Nível 1,50000000.00,4.9,Empresa homologada de primeira linha habilitada para grandes imóveis corporativos e plantas industriais.
+AVAL-002,ValoraBens Engenharia Ltda,Alienação Fiduciária de Máquinas e Equipamentos | Alienação Fiduciária de Imóvel,Sim,Sim,Nível 1,25000000.00,4.8,"Especialista em parques industriais, linhas CNC e galpões logísticos."
+AVAL-003,AutoValia Perícias Automotivas S.A.,Alienação Fiduciária de Veículos,Sim,Sim,Nível 1,15000000.00,4.7,"Referência em avaliação de frotas pesadas, caminhões e ônibus rodoviários."
+AVAL-004,AgroTerra Engenharia e Avaliações Ltda,Alienação Fiduciária de Imóvel | Alienação Fiduciária de Máquinas e Equipamentos,Sim,Sim,Nível 1,30000000.00,4.8,Habilitada para propriedades rurais produtivas e maquinário agrícola pesado.
+AVAL-005,TechMed Avaliações Patrimoniais Ltda,Alienação Fiduciária de Máquinas e Equipamentos,Sim,Sim,Nível 2,5000000.00,4.5,Especializada em equipamentos médicos e hospitalares até R$ 5 milhões.
+AVAL-006,Perícias Rápidas Sul ME,Alienação Fiduciária de Máquinas e Equipamentos,Não,Não,Suspensa,1000000.00,2.6,Credenciamento suspenso por inconsistências metodológicas e teto técnico incompatível com ativos industriais de grande porte.
+AVAL-007,Laudos Express Imóveis Ltda,Alienação Fiduciária de Imóvel,Sim,Não,Suspensa,2000000.00,3.1,Cadastro temporariamente inativo aguardando renovação de certidões de regularidade técnica.
