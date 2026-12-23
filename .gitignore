@@ -4,8 +4,9 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Jupyter / Colab
+# Jupyter / Colab (notebooks mantidos apenas localmente)
 .ipynb_checkpoints/
+*.ipynb
 
 # Runtime artifacts gerados durante execução local
 chroma_*/
